@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "视频监控系统建设招投标商机雷达"
+display_name_en: "Video Surveillance Construction Procurement Radar"
+short_description: "查询视频监控新建、扩建、平台改造及安装集成项目商机"
+description: "查询视频监控系统建设招采线索，按完整系统或实质改造证据区分直接命中、待核验候选与单品零采、纯维保、门禁报警、会议录播、交通执法及泛弱电噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $video-surveillance-system-construction-procurement-radar 查询视频监控建设商机，并保留点位、摄像机、传输、存储、平台、施工和验收范围的核验状态。"
+examples_zh:
+  - "查全国近30天视频监控系统建设项目，先看第1页。"
+  - "查江苏园区视频监控扩建、高清摄像机更新和平台改造商机。"
+  - "分析近6个月视频监控系统建设中标线索，说明样本和金额口径。"
+examples_en:
+  - "Find nationwide video surveillance construction opportunities from the past 30 days, starting with page one."
+  - "Find campus surveillance expansion, HD camera replacement and platform retrofit opportunities in Jiangsu."
+  - "Analyze six months of video surveillance construction awards and state the sample and amount basis."
+interface:
+  display_name: "视频监控系统建设招投标商机雷达"
+  short_description: "查询视频监控新建、扩建、平台改造及安装集成项目商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $video-surveillance-system-construction-procurement-radar 查询视频监控系统建设商机。"
